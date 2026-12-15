@@ -1,0 +1,16 @@
+/bin/
+/obj/
+.vs/
+.vscode/
+*.user
+*.suo
+*.pdb
+*.exe
+*.log
+*.tmp
+*.part
+*.part.map
+.hf-parts/
+tasks.json*
+Thumbs.db
+Desktop.ini
